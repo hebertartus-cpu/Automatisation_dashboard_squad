@@ -19,6 +19,8 @@ TRIBES_FILE = os.path.join(BASE_DIR, "tribes.json")
 # ─────────────────────────────────────────────────────────────────────
 # Données par défaut : tribus + squads
 # ─────────────────────────────────────────────────────────────────────
+
+#Les tribus et squads ont été supprimés pour garder la confidentialité de l'organisation interne de CATS
 DEFAULT_SQUADS = {
     "Tribu 1": ["Squad 1","Squad 2","Squad 3","Squad 4"],
     "Tribu 2": ["Squad 1","Squad 2","Squad 3","Squad 4","Squad 5"],
